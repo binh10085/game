@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Space Shooter</title>
+    <meta name="description" content="A modern, neon-styled space shooter web game.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="score-board">
+                <div>SCORE: <span id="score">0</span></div>
+                <div style="color: #ff0055; margin-top: 5px;">LIVES: <span id="lives">3</span></div>
+                <div id="powerup-display" class="hidden" style="color: #00ff00; margin-top: 5px; font-size: 18px;">POWERUP ACTIVE</div>
+            </div>
+            
+            <div id="start-screen">
+                <h1>NEON SHOOTER</h1>
+                <p>Use <strong>Left/Right Arrows</strong> or <strong>Mouse/Touch</strong> to Move<br>Press <strong>Space</strong> or <strong>Click/Tap</strong> to Shoot</p>
+                <button id="start-btn">START GAME</button>
+            </div>
+
+            <div id="game-over-screen" class="hidden">
+                <h1>GAME OVER</h1>
+                <p>Final Score: <span id="final-score">0</span></p>
+                <button id="restart-btn">PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
